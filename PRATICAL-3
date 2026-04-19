@@ -1,0 +1,27 @@
+
+
+<html> 
+<title> Pratical-3</title>
+ <body> <h4> Twinkle Chaudhary </h4>
+<h4> CS25125 </h4>
+<marquee direction = "Top" scroll delay ="39ms">
+<h2> Hello guys!</marquee>
+<h1 align = "center"> Student List of Section-B </h1>
+ <ul type = "disc">
+<li> TWINKLE </li>
+<li> TOSHIKA </li>
+<li> TANVI </li>
+</ul> <h1 align = "center"> Adjectives assigned to them.</h1>
+<dl>
+ <dt>TWINKLE:</dt>
+ <dd>Self Aware</dd>
+<dt>TOSHIKA:</dt>
+<dd>Positive</dd>
+<dt>TANVI:</dt>
+ <dd>Curious</dd>
+ </dl>
+<a href="https://www.sbjit.edu.in/"> This is our college website </a>
+ <h3> look at the screenshot of beautifull scenery</h3>
+<img src="C:\Users\Admin\Pictures\Screenshots\tt.png" width="300" height = "300">
+</body>
+ </html>
